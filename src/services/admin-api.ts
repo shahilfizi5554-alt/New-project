@@ -17,8 +17,6 @@ import {
 } from './games';
 import type { GameRecord, GameResultRecord } from './games';
 
-const supabase = getSupabaseClient();
-
 export type AdminRole = 'user' | 'admin' | 'super_admin' | 'finance' | 'support' | 'operator';
 
 export type AdminUserRecord = {
