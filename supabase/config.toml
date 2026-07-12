@@ -1,0 +1,10 @@
+project_id = "pcyxtpsaxfsnadvhswbh"
+
+[functions.health-check]
+verify_jwt = false
+
+[functions.payment-webhook]
+verify_jwt = false
+
+[functions.schedule-results]
+verify_jwt = false

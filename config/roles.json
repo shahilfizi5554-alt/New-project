@@ -1,0 +1,32 @@
+{
+  "super_admin": {
+    "label": "Super Admin",
+    "permissions": ["*"],
+    "requiresMfa": true,
+    "requiresIpAllowlist": true
+  },
+  "admin": {
+    "label": "Admin",
+    "permissions": ["users:read", "wallets:review", "games:review", "reports:read", "audit:read"],
+    "requiresMfa": true,
+    "requiresIpAllowlist": true
+  },
+  "finance": {
+    "label": "Finance",
+    "permissions": ["wallets:read", "wallets:mutate", "deposits:review", "withdrawals:review", "reports:read"],
+    "requiresMfa": true,
+    "requiresIpAllowlist": true
+  },
+  "operator": {
+    "label": "Operator",
+    "permissions": ["games:read", "games:review", "promotions:manage", "notifications:send"],
+    "requiresMfa": true,
+    "requiresIpAllowlist": false
+  },
+  "support": {
+    "label": "Support",
+    "permissions": ["users:read", "activity:read"],
+    "requiresMfa": true,
+    "requiresIpAllowlist": false
+  }
+}
